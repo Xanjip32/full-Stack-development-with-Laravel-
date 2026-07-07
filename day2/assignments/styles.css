@@ -1,13 +1,14 @@
 .card {
   position:relative;
   width: 400px;
+ 
 }
 
 .card img {
   width: 100%;
   height: auto;
   display: flex;
-  border-radius: 24px;
+  
 }
 
 .overlay1 {
@@ -15,7 +16,7 @@ position:absolute; top:10px; left:10px;
 color: white;
 background-color: rgb(240, 61, 7);
 padding : 0px 5px;
-border-radius: 24px;
+
 }
 
 .overlay2 {
@@ -23,7 +24,7 @@ position:absolute; top:10px; right:10px;
 color:  rgb(240, 61, 7);;
 background-color:white;
 padding : 0px 5px;
-border-radius: 24px;
+
 }
 
 .container {
@@ -35,6 +36,7 @@ border-radius: 24px;
   justify-content: center;
   align-items: center;
   width: fit-content;
+  overflow: hidden;
 }
 
 .price_container {
